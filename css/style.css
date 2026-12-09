@@ -665,3 +665,11 @@ iframe {
 .grid {
   box-sizing: border-box;
 }
+
+/* Même largeur que l'encadré d'accueil */
+#galerie2,
+#infos {
+  width: 100%;
+  box-sizing: border-box;
+}
+
