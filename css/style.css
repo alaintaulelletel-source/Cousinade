@@ -399,3 +399,89 @@ a {
     align-items: center;
   }
 }
+
+/* ===== Bandeau de navigation Cousinade ===== */
+
+:root {
+  --cousin-brown: #5A4033;
+  --cousin-brown-light: #8A6A55;
+  --cousin-sand: #D8BEA2;
+  --cousin-cream: #F8F3EB;
+}
+
+.cousin-nav {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 14px;
+  margin: 24px auto 30px;
+  padding: 12px;
+  max-width: 1000px;
+  background: rgba(248, 243, 235, 0.94);
+  border: 1px solid var(--cousin-sand);
+  border-radius: 16px;
+  box-shadow: 0 5px 18px rgba(60, 40, 25, 0.12);
+}
+
+.cousin-nav .nav-item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 14px 10px;
+  color: var(--cousin-brown);
+  text-decoration: none;
+  text-align: center;
+  border-radius: 11px;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.cousin-nav .nav-item:hover {
+  background: #EADCCB;
+  transform: translateY(-2px);
+}
+
+.cousin-nav .nav-icon {
+  color: var(--cousin-brown-light);
+  font-size: 25px;
+  line-height: 1;
+}
+
+.cousin-nav .nav-fr {
+  font-family: Georgia, serif;
+  font-size: 17px;
+  font-weight: bold;
+}
+
+.cousin-nav .nav-en {
+  font-size: 12px;
+  color: var(--cousin-brown-light);
+  letter-spacing: 0.4px;
+}
+
+@media (max-width: 600px) {
+  .cousin-nav {
+    gap: 4px;
+    padding: 7px;
+    margin: 16px auto 22px;
+  }
+
+  .cousin-nav .nav-item {
+    padding: 11px 4px;
+  }
+
+  .cousin-nav .nav-fr {
+    font-size: 13px;
+  }
+
+  .cousin-nav .nav-en {
+    font-size: 10px;
+  }
+
+  .cousin-nav .nav-icon {
+    font-size: 21px;
+  }
+}
+
