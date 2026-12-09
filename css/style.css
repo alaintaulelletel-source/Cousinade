@@ -1,14 +1,15 @@
 
 :root {
-  /* Palette officielle Cousinade TAULELLE */
-  --sauge: #9BBE87;
-  --olive: #536C35;
-  --beige: #D0B18B;
-  --creme: #F8F7F1;
+  /* Palette Cousinade TAULELLE */
+  --sauge: #A9BE99;
+  --olive: #758B68;
+  --beige: #D8BEA2;
+  --creme: #F8F3EB;
   --taupe: #82736E;
+  --marron: #5A4033;
 
   /* Couleurs générales */
-  --accent: var(--olive);
+  --accent: var(--sauge);
   --muted: var(--taupe);
   --bg: var(--creme);
   --card: var(--creme);
@@ -16,8 +17,9 @@
   --radius: 12px;
   --maxw: 1400px;
 
-  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  font-family: Georgia, serif;
 }
+
 
 /* Reset et base */
 * {
