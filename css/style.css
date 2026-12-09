@@ -708,9 +708,7 @@ footer {
   display: block;
 }
 
-
 /* ===== AFFICHAGE DES FLYERS ===== */
-
 .flyers-gallery {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -724,7 +722,7 @@ footer {
   width: 100%;
   height: auto;
   border-radius: 8px;
-  box-shadow: 0 4px 12px rgba(90,64,51,.18);
+  box-shadow: 0 4px 12px rgba(90, 64, 51, 0.18);
 }
 
 .flyers-english {
@@ -740,4 +738,3 @@ footer {
     max-width: 100%;
   }
 }
-
