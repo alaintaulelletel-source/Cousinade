@@ -436,6 +436,7 @@ document.getElementById("year").textContent = new Date().getFullYear();
 // Fonction de changement de langue
 function changeLanguage(lang) {
   document.documentElement.lang = lang;
+  document.body.classList.toggle("lang-en", lang === "en");
 
   document.querySelectorAll(".tr").forEach(function(element) {
     element.textContent = element.getAttribute("data-" + lang);
