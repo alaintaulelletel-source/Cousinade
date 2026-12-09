@@ -487,3 +487,98 @@ a {
   }
 }
 
+/* Bandeau de navigation Cousinade */
+.cousin-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  max-width: 1100px;
+  margin: 20px auto 30px;
+  padding: 8px;
+  background: rgba(248, 243, 235, 0.96);
+  border: 1px solid #D8BEA2;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(50, 35, 25, 0.12);
+}
+
+.cousin-nav .nav-item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 12px 8px;
+  text-decoration: none;
+  text-align: center;
+  color: #5A4033;
+  border-radius: 10px;
+}
+
+.cousin-nav .nav-item + .nav-item {
+  border-left: 1px solid #D8BEA2;
+}
+
+.cousin-nav .nav-item:hover {
+  background: #A9BE99;
+}
+
+.cousin-nav .nav-icon {
+  font-size: 21px;
+  color: #758B68;
+}
+
+.cousin-nav .nav-fr {
+  font-family: Georgia, serif;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.cousin-nav .nav-en {
+  font-size: 12px;
+  color: #82736E;
+}
+
+.cousin-nav .nav-language {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 0 12px;
+  white-space: nowrap;
+  font-size: 13px;
+}
+
+.cousin-nav .nav-language a {
+  color: #5A4033;
+  text-decoration: none;
+}
+
+.cousin-nav .nav-language a.active {
+  font-weight: bold;
+}
+
+@media (max-width: 650px) {
+  .cousin-nav {
+    flex-wrap: wrap;
+  }
+
+  .cousin-nav .nav-item {
+    padding: 9px 3px;
+  }
+
+  .cousin-nav .nav-fr {
+    font-size: 12px;
+  }
+
+  .cousin-nav .nav-en {
+    font-size: 10px;
+  }
+
+  .cousin-nav .nav-language {
+    width: 100%;
+    justify-content: center;
+    padding: 8px 0 3px;
+  }
+}
+
