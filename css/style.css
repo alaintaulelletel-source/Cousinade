@@ -90,12 +90,9 @@ nav a:hover {
 
 /* Bandeau d'accueil */
 .hero {
-  background: linear-gradient(
-    90deg,
-    rgba(155,190,135,0.22),
-    rgba(208,177,139,0.22)
-  );
-  padding: 28px;
+  background: rgba(248, 243, 235, 0.94);
+  padding: 32px;
+  border: 1px solid #D8BEA2;
   border-radius: var(--radius);
   display: flex;
   gap: 22px;
@@ -106,45 +103,63 @@ nav a:hover {
   flex: 1;
 }
 
+/* Petit cartouche d'accueil */
 .kicker {
   display: inline-block;
-  background: rgba(155,190,135,0.30);
-  color: var(--olive);
-  padding: 6px 10px;
-  border-radius: 999px;
-  font-weight: 600;
-  margin-bottom: 8px;
+  background: #E5EBDD;
+  color: #5A4033;
+  padding: 7px 14px;
+  border: 1px solid #D8BEA2;
+  border-radius: 30px;
+  font-family: Georgia, serif;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+  margin-bottom: 12px;
 }
 
 h1 {
-  margin: 0 0 8px;
-  font-size: 28px;
+  margin: 0 0 12px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 34px;
+  font-weight: normal;
+  letter-spacing: 1.5px;
+  color: #5A4033;
 }
 
 p.lead {
   margin: 0;
-  color: var(--muted);
+  color: #82736E;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 17px;
+  line-height: 1.6;
 }
 
 .cta {
   margin-top: 14px;
 }
 
-/* Boutons */
+/* Boutons élégants */
 .btn {
-  background: var(--olive);
-  color: #fff;
-  padding: 10px 14px;
-  border-radius: 10px;
-  border: none;
+  background: #758B68;
+  color: #FFFFFF;
+  padding: 11px 20px;
+  border-radius: 8px;
+  border: 1px solid #758B68;
   cursor: pointer;
-  font-weight: 600;
+  font-family: Georgia, serif;
+  font-size: 15px;
+  transition: background 0.2s ease;
+}
+
+.btn:hover {
+  background: #5A4033;
+  border-color: #5A4033;
 }
 
 .btn.ghost {
   background: transparent;
-  color: var(--olive);
-  border: 1px solid rgba(83,108,53,0.25);
+  color: #5A4033;
+  border: 1px solid #D8BEA2;
 }
 
 /* Organisation des colonnes */
@@ -159,12 +174,13 @@ main {
   min-height: 200px;
 }
 
-/* Cartes */
+/* Cartes élégantes */
 .card {
-  background: rgba(248,247,241,0.94);
-  padding: 18px;
+  background: rgba(248, 243, 235, 0.94);
+  padding: 22px;
+  border: 1px solid #D8BEA2;
   border-radius: 12px;
-  box-shadow: 0 6px 18px rgba(83,108,53,0.12);
+  box-shadow: 0 4px 14px rgba(90, 64, 51, 0.08);
 }
 
 .section {
@@ -339,15 +355,13 @@ a {
 
 @media (max-width: 768px) {
   h1 {
-    font-size: 22px;
+    font-size: 26px;
   }
 
   h2 {
-    font-size: 18px;
-  }
-
-  .hero {
-    padding: 18px;
+    font-size: 20px;
+    color: #5A4033;
+    font-family: Georgia, "Times New Roman", serif;
   }
 
   .gallery2 {
@@ -380,13 +394,15 @@ a {
     padding: 12px;
   }
 
-  h1 {
-    font-size: 20px;
-  }
+h1 {
+  font-size: 23px;
+}
 
-  h2 {
-    font-size: 16px;
-  }
+h2 {
+  font-size: 18px;
+  color: #5A4033;
+  font-family: Georgia, "Times New Roman", serif;
+}
 
   .organizer {
     width: 50%;
@@ -401,87 +417,6 @@ a {
     align-items: center;
   }
 }
-
-/* ===== Bandeau de navigation Cousinade ===== */
-
-:root {
-  --cousin-brown: #5A4033;
-  --cousin-brown-light: #8A6A55;
-  --cousin-sand: #D8BEA2;
-  --cousin-cream: #F8F3EB;
-}
-
-.cousin-nav {
-  display: flex;
-  justify-content: center;
-  align-items: stretch;
-  gap: 14px;
-  margin: 24px auto 30px;
-  padding: 12px;
-  max-width: 1000px;
-  background: rgba(248, 243, 235, 0.94);
-  border: 1px solid var(--cousin-sand);
-  border-radius: 16px;
-  box-shadow: 0 5px 18px rgba(60, 40, 25, 0.12);
-}
-
-.cousin-nav .nav-item {
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 5px;
-  padding: 14px 10px;
-  color: var(--cousin-brown);
-  text-decoration: none;
-  text-align: center;
-  border-radius: 11px;
-  transition: background 0.2s ease, transform 0.2s ease;
-}
-
-.cousin-nav .nav-item:hover {
-  background: #EADCCB;
-  transform: translateY(-2px);
-}
-
-.cousin-nav .nav-icon {
-  color: var(--cousin-brown-light);
-  font-size: 25px;
-  line-height: 1;
-}
-
-.cousin-nav .nav-fr {
-  font-family: Georgia, serif;
-  font-size: 17px;
-  font-weight: bold;
-}
-
-.cousin-nav .nav-en {
-  font-size: 12px;
-  color: var(--cousin-brown-light);
-  letter-spacing: 0.4px;
-}
-
-@media (max-width: 600px) {
-  .cousin-nav {
-    gap: 4px;
-    padding: 7px;
-    margin: 16px auto 22px;
-  }
-
-  .cousin-nav .nav-item {
-    padding: 11px 4px;
-  }
-
-  .cousin-nav .nav-fr {
-    font-size: 13px;
-  }
-
-  .cousin-nav .nav-en {
-    font-size: 10px;
-  }
-
 
 /* ===== Bandeau élégant de la Cousinade ===== */
 
@@ -577,4 +512,16 @@ a {
   .cousin-nav .nav-language {
     margin: 4px auto 0;
   }
+}
+
+/* Titres élégants des rubriques */
+h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 24px;
+  font-weight: normal;
+  color: #5A4033;
+  letter-spacing: 0.5px;
+  border-bottom: 1px solid #D8BEA2;
+  padding-bottom: 8px;
+  margin-bottom: 18px;
 }
