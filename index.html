@@ -428,22 +428,6 @@ function changeLanguage(lang) {
 </body>
 </html>
 
-  // ===== COMPTE À REBOURS : JOURS ET HEURES =====
-  function updateCountdown(targetDate, prefix) {
-    const now = new Date();
-    const difference = Math.max(0, targetDate - now);
-
-    const days = Math.floor(difference / (1000 * 60 * 60 * 24));
-    const hours = Math.floor((difference / (1000 * 60 * 60)) % 24);
-
-    document.getElementById(prefix + "-days").textContent = days;
-    document.getElementById(prefix + "-hours").textContent = String(hours).padStart(2, "0");
-  }
-
-  updateCountdown(new Date(2027, 7, 21, 0, 0, 0), "event");
-  setInterval(function() {
-    updateCountdown(new Date(2027, 7, 21, 0, 0, 0), "event");
-  }, 1000);
 
 </script>
 
