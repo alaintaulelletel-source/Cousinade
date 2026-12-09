@@ -165,9 +165,9 @@ p.lead {
 /* Organisation des colonnes */
 .grid {
   display: grid;
-  grid-template-columns: 1fr 360px;
-  gap: 20px;
-  margin-top: 20px;
+  grid-template-columns: 1fr 380px;
+  gap: 24px;
+  margin-top: 24px;
 }
 
 main {
@@ -187,18 +187,19 @@ main {
   margin-bottom: 18px;
 }
 
-/* Programme */
+/* Présentation élégante du programme */
 .program .item {
   display: flex;
-  gap: 12px;
-  padding: 10px 0;
-  border-bottom: 1px dashed rgba(130,115,110,0.35);
+  gap: 16px;
+  padding: 14px 0;
+  border-bottom: 1px solid #E6D9CA;
 }
 
 .program .date {
   min-width: 120px;
-  font-weight: 700;
-  color: var(--olive);
+  font-weight: normal;
+  font-family: Georgia, serif;
+  color: #5A4033;
 }
 
 /* Formulaires */
@@ -209,15 +210,27 @@ form label {
   margin-top: 8px;
 }
 
+/* Champs du formulaire */
 input[type=text],
 input[type=email],
 select,
 textarea {
   width: 100%;
-  padding: 10px;
+  padding: 11px 12px;
   border-radius: 8px;
-  border: 1px solid rgba(83,108,53,0.25);
+  border: 1px solid #D8BEA2;
+  background: #FFFCF8;
+  color: #5A4033;
+  font-family: Georgia, serif;
+  font-size: 15px;
   margin-top: 6px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid #A9BE99;
+  border-color: #758B68;
 }
 
 textarea {
@@ -236,11 +249,19 @@ textarea {
   gap: 8px;
 }
 
+/* Galerie photos élégante */
 .gallery img {
   width: 100%;
-  height: 120px;
+  height: 140px;
   object-fit: cover;
   border-radius: 8px;
+  border: 2px solid #D8BEA2;
+  box-shadow: 0 3px 10px rgba(90, 64, 51, 0.12);
+  transition: transform 0.25s ease;
+}
+
+.gallery img:hover {
+  transform: scale(1.03);
 }
 
 /* Pied de page */
@@ -524,4 +545,21 @@ h2 {
   border-bottom: 1px solid #D8BEA2;
   padding-bottom: 8px;
   margin-bottom: 18px;
+}
+
+/* Liens élégants */
+a {
+  color: #758B68;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: #5A4033;
+}
+
+/* Carte élégante */
+iframe {
+  border: 2px solid #D8BEA2;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(90, 64, 51, 0.12);
 }
