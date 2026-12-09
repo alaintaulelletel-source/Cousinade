@@ -707,3 +707,21 @@ footer {
     max-width: 100%;
   }
 }
+
+
+/* Affichage des affiches selon la langue */
+.flyers-en {
+  display: none;
+}
+
+.flyers-fr {
+  display: grid;
+}
+
+body.lang-en .flyers-fr {
+  display: none;
+}
+
+body.lang-en .flyers-en {
+  display: grid;
+}
