@@ -424,30 +424,31 @@
 </footer>
 
 <!-- GESTION DU CHANGEMENT DE LANGUE -->
-
-<!-- GESTION DU CHANGEMENT DE LANGUE -->
 <script>
   // Année automatique dans le pied de page
   document.getElementById("year").textContent = new Date().getFullYear();
 
-  // Fonction de changement de langue
-  function changeLanguage(lang) {
-    document.documentElement.lang = lang;
+ 
+// Année automatique dans le pied de page
+document.getElementById("year").textContent = new Date().getFullYear();
 
-    // Traduction de tous les textes concernés
-    document.querySelectorAll(".tr").forEach(function(element) {
-      element.textContent = element.getAttribute("data-" + lang);
-    });
+// Fonction de changement de langue
+function changeLanguage(lang) {
+  document.documentElement.lang = lang;
 
-    // Mise à jour du bouton actif
-    document.getElementById("btn-fr").classList.toggle("active", lang === "fr");
-    document.getElementById("btn-en").classList.toggle("active", lang === "en");
+  document.querySelectorAll(".tr").forEach(function(element) {
+    element.textContent = element.getAttribute("data-" + lang);
+  });
 
-    // Mise à jour du titre de la page
-    document.title = lang === "fr"
-      ? "Cousinade Famille Taulelle"
-      : "TAULELLE Family Reunion";
+  document.getElementById("btn-fr").classList.toggle("active", lang === "fr");
+  document.getElementById("btn-en").classList.toggle("active", lang === "en");
+
+  if (lang === "fr") {
+    document.title = "Cousinade Famille Taulelle";
+  } else {
+    document.title = "TAULELLE Family Reunion";
   }
+}
 </script>
 
 </body>
