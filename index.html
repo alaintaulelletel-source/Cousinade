@@ -424,14 +424,14 @@
 </footer>
 
 <!-- GESTION DU CHANGEMENT DE LANGUE -->
-<script>
 
+<!-- GESTION DU CHANGEMENT DE LANGUE -->
+<script>
   // Année automatique dans le pied de page
   document.getElementById("year").textContent = new Date().getFullYear();
 
   // Fonction de changement de langue
   function changeLanguage(lang) {
-
     document.documentElement.lang = lang;
 
     // Traduction de tous les textes concernés
@@ -444,21 +444,14 @@
     document.getElementById("btn-en").classList.toggle("active", lang === "en");
 
     // Mise à jour du titre de la page
-    if (lang === "fr") {
-      document.title = "Cousinade Famille Taulelle";
-    } else {
-      document.title = "TAULELLE Family Reunion";
-    }
-
+    document.title = lang === "fr"
+      ? "Cousinade Famille Taulelle"
+      : "TAULELLE Family Reunion";
   }
-  // Mise à jour du titre de la page
-  if (lang === "fr") {
-    document.title = "Cousinade Famille Taulelle";
-  } else {
-    document.title = "TAULELLE Family Reunion";
-  }
+</script>
 
-}
+</body>
+</html>
 
   // ===== COMPTE À REBOURS : JOURS ET HEURES =====
   function updateCountdown(targetDate, prefix) {
