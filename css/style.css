@@ -482,38 +482,33 @@ a {
     font-size: 10px;
   }
 
-  .cousin-nav .nav-icon {
-    font-size: 21px;
-  }
-}
 
-/* Bandeau de navigation Cousinade */
+/* ===== Bandeau élégant de la Cousinade ===== */
+
 .cousin-nav {
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 0;
+  width: 100%;
   max-width: 1100px;
-  margin: 20px auto 30px;
-  padding: 8px;
-  background: rgba(248, 243, 235, 0.96);
-  border: 1px solid #D8BEA2;
-  border-radius: 14px;
-  box-shadow: 0 6px 20px rgba(50, 35, 25, 0.12);
+  margin: 12px auto 24px;
+  padding: 4px 10px;
+  background: rgba(248, 243, 235, 0.94);
+  border-top: 1px solid #D8BEA2;
+  border-bottom: 1px solid #D8BEA2;
 }
 
 .cousin-nav .nav-item {
-  flex: 1;
   display: flex;
+  flex: 0 1 auto;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
-  gap: 4px;
-  padding: 12px 8px;
+  gap: 2px;
+  padding: 5px 22px;
   text-decoration: none;
   text-align: center;
   color: #5A4033;
-  border-radius: 10px;
 }
 
 .cousin-nav .nav-item + .nav-item {
@@ -521,32 +516,32 @@ a {
 }
 
 .cousin-nav .nav-item:hover {
-  background: #A9BE99;
-}
-
-.cousin-nav .nav-icon {
-  font-size: 21px;
   color: #758B68;
 }
 
 .cousin-nav .nav-fr {
   font-family: Georgia, serif;
-  font-size: 16px;
-  font-weight: bold;
+  font-size: 14px;
+  font-weight: normal;
+  letter-spacing: 1px;
 }
 
 .cousin-nav .nav-en {
-  font-size: 12px;
+  font-family: Georgia, serif;
+  font-size: 10px;
+  font-style: italic;
   color: #82736E;
 }
 
 .cousin-nav .nav-language {
   display: flex;
   align-items: center;
-  gap: 7px;
-  padding: 0 12px;
+  gap: 6px;
+  margin-left: auto;
+  padding: 0 8px;
   white-space: nowrap;
-  font-size: 13px;
+  font-family: Georgia, serif;
+  font-size: 12px;
 }
 
 .cousin-nav .nav-language a {
@@ -556,29 +551,30 @@ a {
 
 .cousin-nav .nav-language a.active {
   font-weight: bold;
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 @media (max-width: 650px) {
   .cousin-nav {
     flex-wrap: wrap;
+    padding: 5px;
   }
 
   .cousin-nav .nav-item {
-    padding: 9px 3px;
+    padding: 5px 8px;
   }
 
   .cousin-nav .nav-fr {
-    font-size: 12px;
+    font-size: 11px;
+    letter-spacing: 0.3px;
   }
 
   .cousin-nav .nav-en {
-    font-size: 10px;
+    font-size: 9px;
   }
 
   .cousin-nav .nav-language {
-    width: 100%;
-    justify-content: center;
-    padding: 8px 0 3px;
+    margin: 4px auto 0;
   }
 }
-
