@@ -618,3 +618,17 @@ iframe {
   }
 }
 
+/* Alignement de la colonne de droite */
+.grid {
+  width: 100%;
+  align-items: start;
+}
+
+.grid aside {
+  width: 100%;
+  min-width: 0;
+}
+
+.grid aside .card {
+  width: 100%;
+}
