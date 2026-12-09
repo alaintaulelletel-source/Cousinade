@@ -708,24 +708,29 @@ footer {
   display: block;
 }
 
+
+/* ===== AFFICHAGE DES FLYERS ===== */
+
+.flyers-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  align-items: start;
+  margin: 25px 0;
+}
+
 .flyers-gallery img {
   display: block;
   width: 100%;
   height: auto;
-  border-radius: 10px;
+  border-radius: 8px;
   box-shadow: 0 4px 12px rgba(90,64,51,.18);
-  transition: transform .2s ease;
-}
-
-.flyers-gallery img:hover {
-  transform: scale(1.03);
 }
 
 .flyers-english {
   grid-template-columns: repeat(2, minmax(0, 1fr));
   max-width: 700px;
-  margin-left: auto;
-  margin-right: auto;
+  margin: 25px auto;
 }
 
 @media (max-width: 600px) {
@@ -735,3 +740,4 @@ footer {
     max-width: 100%;
   }
 }
+
