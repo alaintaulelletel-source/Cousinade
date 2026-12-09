@@ -28,24 +28,16 @@
       data-en="See you on 21 and 22 August 2027">Rendez-vous les 21 et 22 août 2027</span>
   </p>
 
-  <div class="countdown" id="event-countdown">
-    <div class="countdown-unit">
-      <strong id="event-days">--</strong>
-      <span class="tr" data-fr="jours" data-en="days">jours</span>
-    </div>
-    <div class="countdown-unit">
-      <strong id="event-hours">--</strong>
-      <span class="tr" data-fr="heures" data-en="hours">heures</span>
-    </div>
-    <div class="countdown-unit">
-      <strong id="event-minutes">--</strong>
-      <span class="tr" data-fr="minutes" data-en="minutes">minutes</span>
-    </div>
-    <div class="countdown-unit">
-      <strong id="event-seconds">--</strong>
-      <span class="tr" data-fr="secondes" data-en="seconds">secondes</span>
-    </div>
+ <div class="countdown" id="event-countdown">
+  <div class="countdown-unit">
+    <strong id="event-days">--</strong>
+    <span class="tr" data-fr="jours" data-en="days">jours</span>
   </div>
+  <div class="countdown-unit">
+    <strong id="event-hours">--</strong>
+    <span class="tr" data-fr="heures" data-en="hours">heures</span>
+  </div>
+</div>
 </section>
   
   <!-- ACCUEIL -->
@@ -429,7 +421,36 @@
     }
 
   }
+  // Mise à jour du titre de la page
+  if (lang === "fr") {
+    document.title = "Cousinade Famille Taulelle";
+  } else {
+    document.title = "TAULELLE Family Reunion";
+  }
 
+}
+
+  // ===== COMPTE À REBOURS : JOURS ET HEURES =====
+  function updateCountdown(targetDate, prefix) {
+    const now = new Date();
+    const difference = Math.max(0, targetDate - now);
+
+    const days = Math.floor(difference / (1000 * 60 * 60 * 24));
+    const hours = Math.floor((difference / (1000 * 60 * 60)) % 24);
+
+    document.getElementById(prefix + "-days").textContent = days;
+    document.getElementById(prefix + "-hours").textContent = String(hours).padStart(2, "0");
+  }
+
+  updateCountdown(new Date(2027, 7, 21, 0, 0, 0), "event");
+  setInterval(function() {
+    updateCountdown(new Date(2027, 7, 21, 0, 0, 0), "event");
+  }, 1000);
+
+</script>
+
+</body>
+</html>
 </script>
 
 </body>
