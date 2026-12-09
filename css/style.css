@@ -676,39 +676,8 @@ footer {
 }
 
 
-/* ===== GALERIE DES FLYERS ===== */
-
-.flyers-section {
-  margin-top: 30px;
-  padding-top: 20px;
-  text-align: center;
-  border-top: 1px solid #D8BEA2;
-}
-
-.flyers-section h3 {
-  color: #536B4A;
-  margin-bottom: 20px;
-}
-
-.flyers-section h4 {
-  color: #82736E;
-  margin: 20px 0 12px;
-  font-size: 16px;
-}
-
-.flyers-gallery {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 18px;
-  align-items: start;
-  margin-bottom: 25px;
-}
-
-.flyers-gallery a {
-  display: block;
-}
-
 /* ===== AFFICHAGE DES FLYERS ===== */
+
 .flyers-gallery {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
