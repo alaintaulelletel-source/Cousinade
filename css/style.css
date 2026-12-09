@@ -45,10 +45,12 @@ body {
   padding: 24px;
 }
 
-/* Décalage sur grand écran */
+/* Centrage du site sur grand écran */
 @media (min-width: 1024px) {
   .container {
-    margin: 28px 0 28px clamp(40px, 6vw, 1220px);
+    width: calc(100% - 48px);
+    max-width: 1400px;
+    margin: 28px auto;
   }
 }
 
@@ -447,7 +449,7 @@ h2 {
   justify-content: center;
   gap: 0;
   width: 100%;
-  max-width: 1100px;
+  max-width: none;
   margin: 12px auto 24px;
   padding: 4px 10px;
   background: rgba(248, 243, 235, 0.94);
@@ -631,4 +633,35 @@ iframe {
 
 .grid aside .card {
   width: 100%;
+}
+
+/* ===== Alignement final des colonnes ===== */
+
+.grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 380px;
+  gap: 24px;
+  width: 100%;
+  margin-top: 24px;
+  align-items: start;
+}
+
+.grid main {
+  min-width: 0;
+}
+
+.grid aside {
+  width: 100%;
+  min-width: 0;
+}
+
+.grid aside .card {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.hero,
+.cousin-nav,
+.grid {
+  box-sizing: border-box;
 }
