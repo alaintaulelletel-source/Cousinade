@@ -725,3 +725,11 @@ body.lang-en .flyers-fr {
 body.lang-en .flyers-en {
   display: grid;
 }
+
+/* Centrer les deux affiches anglaises */
+.flyers-en {
+  grid-template-columns: repeat(2, minmax(0, 300px));
+  justify-content: center;
+  max-width: 100%;
+  margin: 25px auto;
+}
