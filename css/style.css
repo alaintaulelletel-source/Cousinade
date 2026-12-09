@@ -563,3 +563,58 @@ iframe {
   border-radius: 12px;
   box-shadow: 0 4px 14px rgba(90, 64, 51, 0.12);
 }
+
+/* Présentation centrée de l'accueil */
+.hero-left {
+  width: 100%;
+  text-align: center;
+}
+
+/* Date en vert foncé et majuscules */
+.kicker {
+  color: #536B4A;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  font-weight: bold;
+}
+
+/* Texte d'accueil centré */
+.hero h1,
+.hero p.lead {
+  text-align: center;
+}
+
+.hero p.lead {
+  color: #536B4A;
+}
+
+/* Centrage des rubriques de navigation */
+.cousin-nav {
+  position: relative;
+  padding-right: 75px;
+}
+
+.cousin-nav .nav-item {
+  flex: 1;
+  justify-content: center;
+}
+
+.cousin-nav .nav-language {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+@media (max-width: 650px) {
+  .cousin-nav {
+    padding-right: 5px;
+  }
+
+  .cousin-nav .nav-language {
+    position: static;
+    transform: none;
+    margin: 4px auto 0;
+  }
+}
+
